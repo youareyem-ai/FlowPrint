@@ -39,4 +39,4 @@ Right now, FlowPrint checks for exact three-word matches between two saved songs
 
 ## Demo Video
 
-Video link coming soon.
+https://drive.google.com/file/d/1MiMcQEQc5rdAmQm30v8_x2Jr5JH_YRPQ/view?usp=sharing 
